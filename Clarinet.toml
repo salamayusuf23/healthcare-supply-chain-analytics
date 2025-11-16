@@ -1,12 +1,12 @@
 [project]
-name = "temp-supply"
+name = "healthcare-supply-chain-analytics"
 description = ""
 authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.supply-chain]
+path = "contracts/supply-chain.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
